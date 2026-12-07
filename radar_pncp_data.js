@@ -9812,5 +9812,46 @@ window.RADAR_PNCP_DATA = [
     "tituloCurto": "📦 Contratação de solução de Cloud PBX (PABX em Nuvem), disponibilizada...",
     "numeroEdital": "41",
     "processo": "17784/2026"
+  },
+  {
+    "id": "88150495000186_1_000512_2026",
+    "numeroControle": "88150495000186-1-000512/2026",
+    "orgao": "Prefeitura Municipal de Esteio (Pregão - Eletrônico nº 170)",
+    "cidade": "Esteio",
+    "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA A PRESTAÇÃO DE SERVIÇO CONTINUADO DE ACESSO À INTERNET VIA SATÉLITE DE BAIXA ÓRBITA (LEO) - SMSP - SEI 43.206012.000133/2026-81 (Portal de Compras Públicas)",
+    "valorEstimado": 11510.0,
+    "valorFormatado": "R$ 11.510,00",
+    "dataEncerramento": "06/01/2027 às 10:00",
+    "dataEncerramentoIso": "2027-01-06T10:00:00",
+    "link": "https://pncp.gov.br/app/editais?q=88150495000186-1-000512/2026",
+    "linkPncp": "https://pncp.gov.br/app/editais?q=88150495000186-1-000512/2026",
+    "linkDireto": "https://www.portaldecompraspublicas.com.br/processos",
+    "linkSistemaOficial": "https://www.portaldecompraspublicas.com.br/processos",
+    "tipoLink": "Portal de Compras Públicas",
+    "plataforma": "Portal de Compras Públicas",
+    "ehComprasGov": false,
+    "ehContrataMais": false,
+    "compativelMEI": true,
+    "permiteCompraFornecedor": true,
+    "seloMEI": "⭐ VALE PARANHANA & SINOS • Prioridade Regional",
+    "ehRegiaoProxima": true,
+    "ehValeParanhana": true,
+    "tags": [
+      "Vale Paranhana & Sinos",
+      "Esteio",
+      "Pregão - Eletrônico"
+    ],
+    "scoreOceanoAzul": 90,
+    "nivelConcorrencia": "Baixíssima",
+    "motivosConcorrencia": [
+      "Demanda Regional Vale Paranhana/Sinos (Esteio)",
+      "Valor Compatível MEI"
+    ],
+    "ehDesertaOuProrrogada": false,
+    "titulo": "📦 CONTINUADO DE ACESSO À INTERNET VIA SATÉLITE DE BAIXA ÓRBITA (LEO) ...",
+    "tituloResumo": "📦 CONTINUADO DE ACESSO À INTERNET VIA SATÉLITE DE BAIXA ÓRBITA (LEO) ...",
+    "tituloCurto": "📦 CONTINUADO DE ACESSO À INTERNET VIA SATÉLITE DE BAIXA ÓRBITA (LEO) ...",
+    "numeroEdital": "170",
+    "processo": "170/2026"
   }
 ];
