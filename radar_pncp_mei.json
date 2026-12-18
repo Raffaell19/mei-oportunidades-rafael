@@ -1627,6 +1627,46 @@
     "processo": "168/2026"
   },
   {
+    "id": "00058163000125_1_000194_2026",
+    "numeroControle": "00058163000125-1-000194/2026",
+    "orgao": "POLÍCIA CIVIL - DIVISÃO DE MATERIAL E PATRIMÔNIO/SERVIÇO DE PRONTO ATENDIMENTO (Dispensa nº 9031)",
+    "cidade": "Porto Alegre",
+    "objeto": "Contratação de empresa especializada para o fornecimento, instalação e montagem de um \r\ndepósito de drogas em método construtivo modular (container) para o DENARC, a ser instalado \r\nno interior do galpão (\"garajão\") da Polícia Civil/DENARC, localizado na Av. Presidente Roosevelt, \r\n88, Porto Alegre - RS. O objeto abrange a aquisição de 03 (três) unidades de container DRY 20 pés DC modificadas e adaptadas, incluindo estrutura, isolamento, aberturas, instalações \r\nelétricas e hidráulicas internas, frete e posicionamento.",
+    "valorEstimado": 83707.81,
+    "valorFormatado": "R$ 83.707,81",
+    "dataEncerramento": "28/12/2026 às 13:30",
+    "dataEncerramentoIso": "2026-12-28T13:30:00",
+    "link": "https://pncp.gov.br/app/editais?q=00058163000125-1-000194/2026",
+    "linkPncp": "https://pncp.gov.br/app/editais?q=00058163000125-1-000194/2026",
+    "linkDireto": "https://www.compras.rs.gov.br/editais/9031_2026/360912",
+    "linkSistemaOficial": "https://www.compras.rs.gov.br/editais/9031_2026/360912",
+    "tipoLink": "Link Direto Oficial",
+    "plataforma": "Compras RS (Governo Estadual)",
+    "ehComprasGov": false,
+    "ehContrataMais": false,
+    "compativelMEI": true,
+    "permiteCompraFornecedor": true,
+    "seloMEI": "✓ Compra de Fornecedor / Revenda 100% Permitida",
+    "ehRegiaoProxima": true,
+    "ehValeParanhana": false,
+    "tags": [
+      "Porto Alegre",
+      "Dispensa"
+    ],
+    "scoreOceanoAzul": 85,
+    "nivelConcorrencia": "Baixíssima",
+    "motivosConcorrencia": [
+      "Região Metropolitana / POA (Porto Alegre)",
+      "Portal RS Exclusivo: Exige CFE Estadual"
+    ],
+    "ehDesertaOuProrrogada": false,
+    "titulo": "⚡ Fornecimento, instalação e montagem de um depósito de drogas em método...",
+    "tituloResumo": "⚡ Fornecimento, instalação e montagem de um depósito de drogas em método...",
+    "tituloCurto": "⚡ Fornecimento, instalação e montagem de um depósito de drogas em método...",
+    "numeroEdital": "9031",
+    "processo": "24120400198462"
+  },
+  {
     "id": "88150495000186_1_000534_2026",
     "numeroControle": "88150495000186-1-000534/2026",
     "orgao": "Prefeitura Municipal de Esteio (Dispensa nº 90054)",
