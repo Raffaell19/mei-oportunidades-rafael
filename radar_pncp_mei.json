@@ -2312,45 +2312,5 @@
     "tituloCurto": "🧹 Material de Limpeza e Higienização",
     "numeroEdital": "89",
     "processo": "9846/2026"
-  },
-  {
-    "id": "87344016000108_1_000788_2026",
-    "numeroControle": "87344016000108-1-000788/2026",
-    "orgao": "MUNICIPIO DE PORTAO (Pregão - Eletrônico nº 90)",
-    "cidade": "Portão",
-    "objeto": "LOCAÇÃO DE SOFTWARES",
-    "valorEstimado": 126000.0,
-    "valorFormatado": "R$ 126.000,00",
-    "dataEncerramento": "22/01/2027 às 08:59",
-    "dataEncerramentoIso": "2027-01-22T08:59:00",
-    "link": "https://pncp.gov.br/app/editais?q=87344016000108-1-000788/2026",
-    "linkPncp": "https://pncp.gov.br/app/editais?q=87344016000108-1-000788/2026",
-    "linkDireto": "https://pncp.gov.br/app/editais?q=87344016000108-1-000788/2026",
-    "linkSistemaOficial": "https://pncp.gov.br/app/editais?q=87344016000108-1-000788/2026",
-    "tipoLink": "Edital no PNCP",
-    "plataforma": "Tecnosweb - Tecnologia de Gestão",
-    "ehComprasGov": false,
-    "ehContrataMais": false,
-    "compativelMEI": true,
-    "permiteCompraFornecedor": true,
-    "seloMEI": "⭐ VALE PARANHANA & SINOS • Prioridade Regional",
-    "ehRegiaoProxima": true,
-    "ehValeParanhana": true,
-    "tags": [
-      "Vale Paranhana & Sinos",
-      "Portão",
-      "Pregão - Eletrônico"
-    ],
-    "scoreOceanoAzul": 80,
-    "nivelConcorrencia": "Baixíssima",
-    "motivosConcorrencia": [
-      "Demanda Regional Vale Paranhana/Sinos (Portão)"
-    ],
-    "ehDesertaOuProrrogada": false,
-    "titulo": "📦 Locação de Softwares",
-    "tituloResumo": "📦 Locação de Softwares",
-    "tituloCurto": "📦 Locação de Softwares",
-    "numeroEdital": "90",
-    "processo": "9986/2026"
   }
 ]
