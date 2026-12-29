@@ -121,46 +121,6 @@ window.RADAR_PNCP_DATA = [
     "processo": "591/2026"
   },
   {
-    "id": "90936956000192_1_000149_2026",
-    "numeroControle": "90936956000192-1-000149/2026",
-    "orgao": "PREFEITURA MUNICIPAL DE ROLANTE - RS (Pregão - Eletrônico nº 42)",
-    "cidade": "Rolante",
-    "objeto": "Aquisição de materiais permanentes, equipamentos eletrônicos, equipamentos médicos e mobiliários destinados às Unidades Básicas de Saúde (UBS) do Município de Rolante/RS, com recursos financeiros repassados pelo Governo do Estado do Rio Grande do Sul, vinculados à execução das Portarias SES/RS nº 1.228/2025, nº 1.253/2025 e nº 160/2024.",
-    "valorEstimado": 163506.68,
-    "valorFormatado": "R$ 163.506,68",
-    "dataEncerramento": "29/12/2026 às 08:59",
-    "dataEncerramentoIso": "2026-12-29T08:59:00",
-    "link": "https://pncp.gov.br/app/editais?q=90936956000192-1-000149/2026",
-    "linkPncp": "https://pncp.gov.br/app/editais?q=90936956000192-1-000149/2026",
-    "linkDireto": "https://pncp.gov.br/app/editais?q=90936956000192-1-000149/2026",
-    "linkSistemaOficial": "https://pncp.gov.br/app/editais?q=90936956000192-1-000149/2026",
-    "tipoLink": "Edital no PNCP",
-    "plataforma": "Abase Sistemas",
-    "ehComprasGov": false,
-    "ehContrataMais": false,
-    "compativelMEI": true,
-    "permiteCompraFornecedor": true,
-    "seloMEI": "⭐ VALE PARANHANA & SINOS • Prioridade Regional",
-    "ehRegiaoProxima": true,
-    "ehValeParanhana": true,
-    "tags": [
-      "Vale Paranhana & Sinos",
-      "Rolante",
-      "Pregão - Eletrônico"
-    ],
-    "scoreOceanoAzul": 80,
-    "nivelConcorrencia": "Baixíssima",
-    "motivosConcorrencia": [
-      "Demanda Regional Vale Paranhana/Sinos (Rolante)"
-    ],
-    "ehDesertaOuProrrogada": false,
-    "titulo": "🩺 Materiais permanentes, equipamentos eletrônicos, equipamentos médicos...",
-    "tituloResumo": "🩺 Materiais permanentes, equipamentos eletrônicos, equipamentos médicos...",
-    "tituloCurto": "🩺 Materiais permanentes, equipamentos eletrônicos, equipamentos médicos...",
-    "numeroEdital": "42",
-    "processo": "197"
-  },
-  {
     "id": "90832619000155_1_000691_2026",
     "numeroControle": "90832619000155-1-000691/2026",
     "orgao": "DIVISÃO DE LICITAÇÕES E CONTRATOS (Pregão - Eletrônico nº 093)",
@@ -3964,6 +3924,46 @@ window.RADAR_PNCP_DATA = [
     "tituloCurto": "📦 Materiais de Consumo",
     "numeroEdital": "155",
     "processo": "155/2026"
+  },
+  {
+    "id": "90936956000192_1_000149_2026",
+    "numeroControle": "90936956000192-1-000149/2026",
+    "orgao": "PREFEITURA MUNICIPAL DE ROLANTE - RS (Pregão - Eletrônico nº 42)",
+    "cidade": "Rolante",
+    "objeto": "Aquisição de materiais permanentes, equipamentos eletrônicos, equipamentos médicos e mobiliários destinados às Unidades Básicas de Saúde (UBS) do Município de Rolante/RS, com recursos financeiros repassados pelo Governo do Estado do Rio Grande do Sul, vinculados à execução das Portarias SES/RS nº 1.228/2025, nº 1.253/2025 e nº 160/2024.",
+    "valorEstimado": 163506.68,
+    "valorFormatado": "R$ 163.506,68",
+    "dataEncerramento": "14/01/2027 às 08:59",
+    "dataEncerramentoIso": "2027-01-14T08:59:00",
+    "link": "https://pncp.gov.br/app/editais?q=90936956000192-1-000149/2026",
+    "linkPncp": "https://pncp.gov.br/app/editais?q=90936956000192-1-000149/2026",
+    "linkDireto": "https://www.portaldecompraspublicas.com.br/",
+    "linkSistemaOficial": "https://www.portaldecompraspublicas.com.br/",
+    "tipoLink": "Link Direto Oficial",
+    "plataforma": "Portal de Compras Públicas",
+    "ehComprasGov": false,
+    "ehContrataMais": false,
+    "compativelMEI": true,
+    "permiteCompraFornecedor": true,
+    "seloMEI": "⭐ VALE PARANHANA & SINOS • Prioridade Regional",
+    "ehRegiaoProxima": true,
+    "ehValeParanhana": true,
+    "tags": [
+      "Vale Paranhana & Sinos",
+      "Rolante",
+      "Pregão - Eletrônico"
+    ],
+    "scoreOceanoAzul": 80,
+    "nivelConcorrencia": "Baixíssima",
+    "motivosConcorrencia": [
+      "Demanda Regional Vale Paranhana/Sinos (Rolante)"
+    ],
+    "ehDesertaOuProrrogada": false,
+    "titulo": "🩺 Materiais permanentes, equipamentos eletrônicos, equipamentos médicos...",
+    "tituloResumo": "🩺 Materiais permanentes, equipamentos eletrônicos, equipamentos médicos...",
+    "tituloCurto": "🩺 Materiais permanentes, equipamentos eletrônicos, equipamentos médicos...",
+    "numeroEdital": "42",
+    "processo": "197"
   },
   {
     "id": "88254875000160_1_000608_2026",
