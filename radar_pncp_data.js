@@ -5218,5 +5218,45 @@ window.RADAR_PNCP_DATA = [
     "tituloCurto": "⚽ Pregão Eletrônico para Registro de Preços de Aquisição de Materiais...",
     "numeroEdital": "PCE 172",
     "processo": "744/2026"
+  },
+  {
+    "id": "87344016000108_1_000807_2026",
+    "numeroControle": "87344016000108-1-000807/2026",
+    "orgao": "MUNICIPIO DE PORTAO (Pregão - Eletrônico nº 93)",
+    "cidade": "Portão",
+    "objeto": "MANUTENÇÃO E CONSERVAÇÃO DE VEÍCULOS",
+    "valorEstimado": 611970.4,
+    "valorFormatado": "R$ 611.970,40",
+    "dataEncerramento": "29/01/2027 às 08:59",
+    "dataEncerramentoIso": "2027-01-29T08:59:00",
+    "link": "https://pncp.gov.br/app/editais?q=87344016000108-1-000807/2026",
+    "linkPncp": "https://pncp.gov.br/app/editais?q=87344016000108-1-000807/2026",
+    "linkDireto": "https://pncp.gov.br/app/editais?q=87344016000108-1-000807/2026",
+    "linkSistemaOficial": "https://pncp.gov.br/app/editais?q=87344016000108-1-000807/2026",
+    "tipoLink": "Edital no PNCP",
+    "plataforma": "Tecnosweb - Tecnologia de Gestão",
+    "ehComprasGov": false,
+    "ehContrataMais": false,
+    "compativelMEI": true,
+    "permiteCompraFornecedor": true,
+    "seloMEI": "⭐ VALE PARANHANA & SINOS • Prioridade Regional",
+    "ehRegiaoProxima": true,
+    "ehValeParanhana": true,
+    "tags": [
+      "Vale Paranhana & Sinos",
+      "Portão",
+      "Pregão - Eletrônico"
+    ],
+    "scoreOceanoAzul": 80,
+    "nivelConcorrencia": "Baixíssima",
+    "motivosConcorrencia": [
+      "Demanda Regional Vale Paranhana/Sinos (Portão)"
+    ],
+    "ehDesertaOuProrrogada": false,
+    "titulo": "📦 Manutenção e Conservação de Veículos",
+    "tituloResumo": "📦 Manutenção e Conservação de Veículos",
+    "tituloCurto": "📦 Manutenção e Conservação de Veículos",
+    "numeroEdital": "93",
+    "processo": "10507/2026"
   }
 ];
